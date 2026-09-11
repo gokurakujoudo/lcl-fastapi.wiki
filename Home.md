@@ -16,6 +16,10 @@ Windows/Linux workers, request logging, health checks, and offline Swagger UI.
 
 ## Start small
 
+Follow [Build a product catalog service from scratch](https://gokurakujoudo.github.io/lcl-fastapi/build-a-service/)
+for a complete walkthrough from an empty directory through configuration,
+typed routes, logs, verification, graceful shutdown, and deployment preparation.
+
 1. **Install** in a Python 3.14 virtual environment: `python -m pip install lcl-fastapi==0.1.0`.
 2. **Run your first service** with the [quick start](https://github.com/gokurakujoudo/lcl-fastapi#start-a-service).
 3. **Compose your application** using the [minimal](https://github.com/gokurakujoudo/lcl-fastapi/tree/main/examples/minimal) and [Router/lifespan](https://github.com/gokurakujoudo/lcl-fastapi/tree/main/examples/composed) example projects.

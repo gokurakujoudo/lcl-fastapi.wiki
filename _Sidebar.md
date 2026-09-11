@@ -5,6 +5,7 @@
 
 **Get started**
 
+- [Build a real service](https://gokurakujoudo.github.io/lcl-fastapi/build-a-service/)
 - [Quick start](https://github.com/gokurakujoudo/lcl-fastapi#start-a-service)
 - [Example projects](https://github.com/gokurakujoudo/lcl-fastapi/tree/main/examples)
 
